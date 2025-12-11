@@ -1,0 +1,65 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(150, 190, 224);
+}
+nav{
+    background-color:#A3CCDA ;
+    width: 200px;
+    height: 100vh;
+    position: fixed;
+}
+nav a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color:#6D94C5;
+    padding: 7%;
+    display: block;
+}
+ul{
+    list-style: none;
+}
+a:hover{
+    color: aliceblue;
+    background-color: rgb(142, 222, 247);
+}
+form{
+    background-color: rgb(109, 170, 240);
+    width: 220px;
+    margin-left: 40%;
+    font-weight: 500;
+    border-radius: 10%;
+    font-size: 20px;
+    padding: 2%;
+    text-align: center;
+}
+button:hover{
+       background-color: rgb(187, 188, 189);
+}
+textarea{
+    width: 200px;
+    height: 100px;
+}
+h1{
+    text-align: center;
+    text-transform: uppercase;
+    font-family: "Give You Glory", cursive;
+    color: #647FBC;
+    text-shadow: 2px 2px 2px rgb(255, 255, 255);
+    padding: 2px;
+}
+footer{
+    background-color: #A3CCDA;
+    text-align: center ;
+    color: #3779eb;
+    margin-top: 3%;
+    padding: 1%;
+    text-transform: uppercase;
+}
+footer img{
+    width: 50px;
+    margin-right: 2%;
+}
+footer p{
+    font-size: 150%;
+}

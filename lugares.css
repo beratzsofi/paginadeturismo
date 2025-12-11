@@ -1,0 +1,85 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url(/imagenes/fondoo.jpg);
+    background-size: cover;
+}
+nav{
+    background-color:#b2d1e7;
+    width: 100% ;
+    height: 80px;
+}
+nav ul{
+    float: right;
+    text-transform: uppercase;
+    margin-right: 2%;
+}
+nav ul li{
+    display: inline-block;
+    line-height: 50px;
+    margin-left: 30px;   
+}
+nav ul li a{
+    text-decoration: none;
+    color: #3692fc;
+    font-size: 100%;
+    padding: 7px 15px;
+}
+a:hover{
+    color: rgb(185, 218, 247);
+}
+h1{
+    text-align: center; 
+    color:#9ECAD6;
+    text-transform: uppercase;
+    font-family:"DynaPuff", system-ui;
+    text-shadow: 2px 1px 2px rgb(252, 252, 252);
+    padding: 2px;
+    letter-spacing: 2px;
+}
+.encabe h3{
+    font-family:  "Xanh Mono", monospace; 
+    text-transform: uppercase;
+    color: #B3C8CF;
+    font-weight: 900;
+    text-align: center;
+}
+.foto img{
+    width: 100%;
+}
+.foto{
+    display: flex;
+    align-items: center;
+    padding: 1%;
+}
+.foto p{
+    padding: 1%;
+    background-color:#E4EBF0;
+}
+.foto:hover p{
+    color: #97b6eb;
+    font-size: 110%;
+}
+.foto:hover img{
+    filter: grayscale(0.7);
+    transition: all 0.25 ease;
+}
+footer{
+    background-color:#b2d1e7; ;
+    text-align: center ;
+    color: #3779eb;
+    margin-top: 10%;
+    padding: 1%;
+    text-transform: uppercase;
+}
+.video{
+    margin-left: 30%;
+}
+footer img{
+    width: 50px;
+    margin-right: 2%;
+}
+footer p{
+    font-size: 150%;
+}
+

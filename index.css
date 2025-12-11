@@ -1,0 +1,170 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-image: url(/imagenes/fondo.jpg);    
+}
+nav{
+    background-color: #58A0C8;
+    width: 100% ;
+    height: 80px;
+}
+.enlace{
+    position: absolute;
+    padding: 15px 60px;
+}
+.enlace img{
+    width: 100px;
+}
+nav ul{
+    float: right;
+    text-transform: uppercase;
+    margin-right: 2%;
+}
+nav ul li{
+    display: inline-block;
+    line-height: 50px;
+    margin-left: 30px;   
+}
+nav ul li a{
+    text-decoration: none;
+    color: #afdfec;
+    font-size: 100%;
+    padding: 7px 15px;
+}
+a:hover{
+    color: aliceblue;
+}
+.boton-menu{
+    color: rgb(250, 250, 250);
+    font-size: 25px;
+    float: right;
+    line-height: 80px;
+    cursor: pointer;
+    margin-right: 7px;
+    display: none;    
+}
+#boton{
+    display: none;
+}
+@media (max-width: 858px) {
+    .boton-menu{
+        display: block;
+    }
+    ul{
+        position: fixed;
+        width: 100%;
+        height: 110vh;
+        background-color: #2cabf0;
+        top: 80px;
+        left: -110%;
+        text-align: center;
+     }
+    nav ul li{
+        display: block;
+        margin: 40px;
+        line-height: 40px;
+    }
+    #boton:checked ~ ul {
+        left: 0;
+    }     
+}
+.banner img{
+    width: 100%;
+    height: 350px;
+}
+.galeria{
+    margin-left: 13%;
+    margin-top: 5%;
+    width: 200px;
+    float: left;
+    cursor: pointer;
+    height: 350px;
+}
+.foto img{
+    width: 100%;
+    height: 200px;
+}
+.pie{
+    text-align: center;
+    color: rgb(220, 238, 255);
+}
+.pie h3{
+    font-family: "Nanum Myeongjo", serif;
+    padding: 4px;
+}
+
+h1{
+    font-family: "Nanum Myeongjo", serif;
+    text-align: center;
+    color: #58A0C8;
+    text-transform: uppercase;
+    text-shadow: 2px 1px 2px rgb(252, 252, 252);
+    padding: 2px;
+    letter-spacing: 2px;
+}
+.encabe h3{
+    text-align: center;
+    font-family:"Tinos", serif;
+    font-weight: 900;
+    color:#3779eb;
+}
+.contenido{
+    background-color: #58A0C8;
+    width: 400px;
+    height: 150px;
+    float:right;
+    margin-top:30pX;
+    margin-left:10%;
+    margin-right:10%;
+    color: rgb(192, 222, 248);
+}
+.texto{
+    padding: 3px;
+}
+.texto h2{
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+   text-align: center;
+   color: #cddfff;
+   text-transform: uppercase;
+}
+.info{
+    background-color: #75a9ec;
+    width: 200px;
+    height: 220px;
+    float: right;
+    margin-top: 5%;
+    margin-left:5%;
+    margin-right: 10%;
+    color: rgb(192, 222, 248);
+    padding: 1%;
+
+}
+.subtitulo{
+    text-align: center;
+    text-transform: uppercase;
+    color: #b4def5;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.subtitulo h3{
+    padding: 1px;
+}
+.logo img{
+    width: 30px;
+    height: 30px;
+    float: left;   
+}
+footer{
+    background-color: #6ac4f5;
+    text-align: center ;
+    color: #3779eb;
+    margin-top: 70%;
+    padding: 1%;
+}
+footer img{
+    width: 50px;
+    margin-right: 2%;
+}
+footer p{
+    font-size: 150%;
+}
